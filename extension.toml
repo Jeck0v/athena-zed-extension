@@ -1,0 +1,10 @@
+id = "athena-dsl-theme"
+name = "Athena DSL Theme"
+description = "Beautiful syntax highlighting theme for Athena DSL (.ath) files"
+version = "0.1.0"
+schema_version = 1
+authors = ["Athena DSL Community"]
+repository = "https://github.com/athena-dsl/athena-zed-theme"
+
+[themes]
+path = "themes"
