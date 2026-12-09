@@ -1,0 +1,4 @@
+name = "Athena"
+grammar = "athena"
+path_suffixes = ["ath"]
+line_comments = ["// "]

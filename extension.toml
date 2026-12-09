@@ -1,10 +1,12 @@
-id = "athena-dsl-theme"
-name = "Athena DSL Theme"
-description = "Beautiful syntax highlighting theme for Athena DSL (.ath) files"
-version = "0.1.0"
+id = "athena"
+name = "Athena"
+description = "Syntax highlighting for Athena DSL (.ath) files"
+version = "0.2.0"
 schema_version = 1
-authors = ["Athena DSL Community"]
-repository = "https://github.com/athena-dsl/athena-zed-theme"
+authors = ["Jeck0v"]
+repository = "https://github.com/Jeck0v/athena-zed-extension"
 
-[themes]
-path = "themes"
+[grammars.athena]
+repository = "https://github.com/Jeck0v/tree-sitter-athena"
+# The tree-sitter-athena commit to build: set it to the pushed commit with the current grammar.
+rev = "4f4dc080e076a34e8015dc1eff022b2a886627ea"
