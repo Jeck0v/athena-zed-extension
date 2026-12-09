@@ -9,4 +9,4 @@ repository = "https://github.com/Jeck0v/athena-zed-extension"
 [grammars.athena]
 repository = "https://github.com/Jeck0v/tree-sitter-athena"
 # The tree-sitter-athena commit to build: set it to the pushed commit with the current grammar.
-rev = "4f4dc080e076a34e8015dc1eff022b2a886627ea"
+rev = "b80ff5625f1725bbd27fd9a4b093a29f666bac26"
